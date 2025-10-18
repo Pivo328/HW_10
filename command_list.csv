@@ -1,0 +1,48 @@
+    1  ~cd 
+    2  [200~~cd
+    3  ~cd
+    4  ~cd
+    5  ~cd 
+    6  ~cd pivo
+    7  [200~-c && rm ~/.bash_history
+    8  -c && rm ~/.bash_history
+    9  cd /c/Users/Pivo_328/Gomicheskiy
+   10  pwd
+   11  ls
+   12  -c && rm ~/.bash_history
+   13  git config --global user.name "Pivo328"
+   14  git config --global user.email "mao20051803@gmail.com"
+   15  git config --global --list
+   16  git clone https://github.com/Pivo328/HW10.git
+   17  git clone https://github.com/Pivo328/HW_10.git
+   18  cd repository
+   19  cd HW_10
+   20  git status
+   21  touch text_ingore.txt
+   22  ls
+   23  echo "text_ignore.txt" >> .gitignore
+   24  cat .gitignore
+   25  git status
+   26  git status
+   27  git status
+   28  touch main_test.txt
+   29  ls
+   30  git add .
+   31  git status
+   32  git checkout -b develop
+   33  touch develop_test.txt
+   34  git add /
+   35  git add .
+   36  git status
+   37  echo "just a small brain" >>develop_text.txt
+   38  cat develop_test.txt
+   39  git status
+   40  git add develop_text.txt
+   41  git add .
+   42  git status
+   43  echo "just a small brain" >>develop_text.txt
+   44  cat develop_test.txt
+   45  git checkout main
+   46  git merge develop
+   47  git log --oneline --graph --all
+   48  history > command_list.csv
